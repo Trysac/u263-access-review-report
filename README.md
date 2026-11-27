@@ -7,8 +7,10 @@ Build periodic access review reports from system account exports and an HR roste
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-access-review-report
+pip install "git+https://github.com/Trysac/u263-access-review-report"
 ```
 
 ## Usage
