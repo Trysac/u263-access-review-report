@@ -11,4 +11,4 @@
 
 ## Discarded
 
-The specification does not name discarded tools. The implementation has no runtime dependencies.
+No discarded tools are recorded. The implementation has no runtime dependencies.
