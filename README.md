@@ -1,7 +1,6 @@
 # trysac-access-review-report
 
 [![CI](https://github.com/Trysac/u263-access-review-report/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u263-access-review-report/actions/workflows/ci.yml)
-[![PyPI version](https://badge.fury.io/py/trysac-access-review-report.svg)](https://badge.fury.io/py/trysac-access-review-report)
 
 Build periodic access review reports from system account exports and an HR roster. The library reads exported CSV data, applies explicit dated rules, and writes CSV or JSON. It detects terminated users with access, orphaned accounts, dormant accounts, never-used accounts, and privileged roles.
 
